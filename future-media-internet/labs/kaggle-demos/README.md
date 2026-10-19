@@ -30,7 +30,7 @@
 ## 课堂建议顺序
 
 - **Session 1**：Demo 1（10 分钟）→ Demo 2（12 分钟）
-- **Session 2**：Demo 5（10 分钟）→ Demo 6（8 分钟）→ Demo 7（8 分钟）
+- **Session 2**：Demo 5（10 分钟）→ Demo 6（15–20 分钟，含动手；时间紧时可只做第零至第四幕）→ Demo 7（8 分钟）
 - **简要介绍**：Demo 3、Demo 4
 
 ## 从 Kaggle 同步最新版
@@ -44,3 +44,9 @@ git diff
 ```
 
 确认差异和校验结果后，再提交到 GitHub。
+
+> **Demo 6 注意**：`demo6-hd-video-impairments.ipynb` 已在 GitHub 端整体重写（统一播放模拟器、
+> 预测—验证、Monte Carlo、ABR 挑战、Playground）。**先把新版上传到 Kaggle 对应 Notebook，再运行同步**；
+> 否则同步会用 Kaggle 上的旧版覆盖它。新版默认离线合成视频；如需换成真实短视频，
+> 在 Kaggle 挂载含 `.mp4/.mov/.avi/.mkv/.webm` 的 Dataset（≥6 秒，需自有版权或 CC 授权），
+> Notebook 会自动使用，也可设置 `VIDEO_SOURCE`。`ipywidgets`（滑块；Kaggle 的 Save & Run All 批处理模式下自动关闭）与 `opencv`（读取真实视频）均为可选依赖。
